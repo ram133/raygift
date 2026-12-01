@@ -1,12 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-20T11:39:12.583Z",
+  "updatedAt": "2026-12-01T04:34:32.650Z",
   "holders": {
     "v_o882kh": {
       "id": "v_o882kh",
       "nickname": "Cobalt Relic #99",
       "joinedAt": "2026-11-20T11:39:12.583Z",
       "updatedAt": "2026-11-20T11:39:12.583Z",
+      "lastDropAt": null,
+      "dropCount": 0,
+      "xp": 0,
+      "shards": 2,
+      "upgrades": [],
+      "inventory": {},
+      "rewards": [],
+      "lastDrop": null
+    },
+    "v_9izpyg": {
+      "id": "v_9izpyg",
+      "nickname": "Silent Latch #62",
+      "joinedAt": "2026-12-01T04:34:32.650Z",
+      "updatedAt": "2026-12-01T04:34:32.650Z",
       "lastDropAt": null,
       "dropCount": 0,
       "xp": 0,
