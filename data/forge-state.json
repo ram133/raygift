@@ -1,5 +1,36 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-20T04:44:00Z",
-  "crafters": {}
+  "updatedAt": "2026-12-01T19:00:51.812Z",
+  "crafters": {
+    "f_3mzho4": {
+      "id": "f_3mzho4",
+      "nickname": "Copper Kiln #50",
+      "joinedAt": "2026-12-01T19:00:51.812Z",
+      "updatedAt": "2026-12-01T19:00:51.812Z",
+      "claimCharges": 3,
+      "lastClaimAt": null,
+      "xp": 0,
+      "parts": {
+        "ember_core": 1,
+        "sun_alloy": 1,
+        "tide_shard": 0
+      },
+      "collectibles": [
+        {
+          "id": "col_1",
+          "name": "Ember Core",
+          "partKey": "ember_core",
+          "tierIndex": 0,
+          "tierName": "Scrap",
+          "count": 1
+        }
+      ],
+      "display": {
+        "title": "Starter Bench",
+        "theme": "obsidian",
+        "spotlightItemId": "col_1",
+        "bio": "Forging free parts on RayGift."
+      }
+    }
+  }
 }
