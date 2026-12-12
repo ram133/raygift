@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T00:43:45.607Z",
+  "updatedAt": "2026-12-12T00:43:56.712Z",
   "holders": {
     "v_o882kh": {
       "id": "v_o882kh",
@@ -34,15 +34,24 @@
       "id": "v_16e7kpd",
       "nickname": "Solar Goblet #41",
       "joinedAt": "2026-12-12T00:43:45.607Z",
-      "updatedAt": "2026-12-12T00:43:45.607Z",
-      "lastDropAt": null,
-      "dropCount": 0,
-      "xp": 0,
-      "shards": 2,
+      "updatedAt": "2026-12-12T00:43:56.712Z",
+      "lastDropAt": "2026-12-12T00:43:56.712Z",
+      "dropCount": 1,
+      "xp": 15,
+      "shards": 3,
       "upgrades": [],
-      "inventory": {},
+      "inventory": {
+        "copper_key": 1
+      },
       "rewards": [],
-      "lastDrop": null
+      "lastDrop": {
+        "id": "copper_key",
+        "name": "Copper Key",
+        "rarity": "Common",
+        "oddsPct": 55,
+        "shardsEarned": 1,
+        "claimedAt": "2026-12-12T00:43:56.712Z"
+      }
     }
   },
   "claimedRewards": {}
