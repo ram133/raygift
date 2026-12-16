@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T04:16:03.386Z",
+  "updatedAt": "2026-12-16T04:16:30.605Z",
   "holders": {
     "v_o882kh": {
       "id": "v_o882kh",
@@ -71,12 +71,14 @@
       "id": "v_ry45li",
       "nickname": "Lunar Cipher #64",
       "joinedAt": "2026-12-16T04:14:16.904Z",
-      "updatedAt": "2026-12-16T04:16:03.386Z",
+      "updatedAt": "2026-12-16T04:16:30.605Z",
       "lastDropAt": "2026-12-16T04:16:03.386Z",
       "dropCount": 1,
-      "xp": 15,
-      "shards": 3,
-      "upgrades": [],
+      "xp": 30,
+      "shards": 0,
+      "upgrades": [
+        "lucky_lockpick"
+      ],
       "inventory": {
         "glass_vial": 1
       },
