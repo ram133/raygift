@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T00:43:56.712Z",
+  "updatedAt": "2026-12-16T00:36:54.461Z",
   "holders": {
     "v_o882kh": {
       "id": "v_o882kh",
@@ -52,6 +52,20 @@
         "shardsEarned": 1,
         "claimedAt": "2026-12-12T00:43:56.712Z"
       }
+    },
+    "v_ye39bl": {
+      "id": "v_ye39bl",
+      "nickname": "Silent Keystone #67",
+      "joinedAt": "2026-12-16T00:36:54.461Z",
+      "updatedAt": "2026-12-16T00:36:54.461Z",
+      "lastDropAt": null,
+      "dropCount": 0,
+      "xp": 0,
+      "shards": 2,
+      "upgrades": [],
+      "inventory": {},
+      "rewards": [],
+      "lastDrop": null
     }
   },
   "claimedRewards": {}
