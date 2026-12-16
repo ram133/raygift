@@ -8,7 +8,7 @@ jobs:
   standards:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verify Footer
         run: |
           if [ -f "index.html" ]; then
