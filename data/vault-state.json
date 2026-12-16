@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:36:54.461Z",
+  "updatedAt": "2026-12-16T04:14:16.904Z",
   "holders": {
     "v_o882kh": {
       "id": "v_o882kh",
@@ -58,6 +58,20 @@
       "nickname": "Silent Keystone #67",
       "joinedAt": "2026-12-16T00:36:54.461Z",
       "updatedAt": "2026-12-16T00:36:54.461Z",
+      "lastDropAt": null,
+      "dropCount": 0,
+      "xp": 0,
+      "shards": 2,
+      "upgrades": [],
+      "inventory": {},
+      "rewards": [],
+      "lastDrop": null
+    },
+    "v_ry45li": {
+      "id": "v_ry45li",
+      "nickname": "Lunar Cipher #64",
+      "joinedAt": "2026-12-16T04:14:16.904Z",
+      "updatedAt": "2026-12-16T04:14:16.904Z",
       "lastDropAt": null,
       "dropCount": 0,
       "xp": 0,
