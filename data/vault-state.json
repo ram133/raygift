@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T04:16:30.605Z",
+  "updatedAt": "2026-12-17T01:13:24.873Z",
   "holders": {
     "v_o882kh": {
       "id": "v_o882kh",
@@ -91,6 +91,20 @@
         "shardsEarned": 1,
         "claimedAt": "2026-12-16T04:16:03.386Z"
       }
+    },
+    "v_x0wjq1": {
+      "id": "v_x0wjq1",
+      "nickname": "Clever Latch #11",
+      "joinedAt": "2026-12-17T01:13:24.873Z",
+      "updatedAt": "2026-12-17T01:13:24.873Z",
+      "lastDropAt": null,
+      "dropCount": 0,
+      "xp": 0,
+      "shards": 2,
+      "upgrades": [],
+      "inventory": {},
+      "rewards": [],
+      "lastDrop": null
     }
   },
   "claimedRewards": {}
