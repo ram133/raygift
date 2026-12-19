@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:38:09.650Z",
+  "updatedAt": "2026-12-19T14:45:45.386Z",
   "crafters": {
     "f_3mzho4": {
       "id": "f_3mzho4",
@@ -37,6 +37,36 @@
       "nickname": "Drift Hammer #98",
       "joinedAt": "2026-12-13T11:38:09.650Z",
       "updatedAt": "2026-12-13T11:38:09.650Z",
+      "claimCharges": 3,
+      "lastClaimAt": null,
+      "xp": 0,
+      "parts": {
+        "ember_core": 1,
+        "sun_alloy": 1,
+        "tide_shard": 0
+      },
+      "collectibles": [
+        {
+          "id": "col_1",
+          "name": "Ember Core",
+          "partKey": "ember_core",
+          "tierIndex": 0,
+          "tierName": "Scrap",
+          "count": 1
+        }
+      ],
+      "display": {
+        "title": "Starter Bench",
+        "theme": "obsidian",
+        "spotlightItemId": "col_1",
+        "bio": "Forging free parts on RayGift."
+      }
+    },
+    "f_7sn1jj": {
+      "id": "f_7sn1jj",
+      "nickname": "Solar Prism #47",
+      "joinedAt": "2026-12-19T14:45:45.386Z",
+      "updatedAt": "2026-12-19T14:45:45.386Z",
       "claimCharges": 3,
       "lastClaimAt": null,
       "xp": 0,
